@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>BAE Yosup</title>
+<meta name="claude:search" content="Personal portfolio of theatre director BAE Yosup: profile, the path from Tuida to Muddha, selected works with photo sliders, chronology of productions, awards, positions and teaching, in English and Korean. A white three-column sheet that scrolls endlessly; the latest work links to its process chronology. Artist homepage, CV, portfolio.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -128,8 +129,8 @@ input[type=file]{display:none}
   var view=parseHash(), lang=view.lang;
   function other(){return lang==='ko'?'en':'ko';}
   var UI={
-    en:{more:'Read more →',back:'← BAE Yosup',section:'Add section',path:'From Tuida to Muddha',works:'Selected Works',chron:'Chronology',awards:'Awards',career:'Positions & Education',teaching:'Teaching',contact:'Contact: ',copy:'copy',copied:'copied',select:'select the address to copy',video:'Video',next:' — click the photo for the next one',title:'BAE Yosup',fail:'The page content could not be loaded. Reload to try again.'},
-    ko:{more:'자세히 보기 →',back:'← 배요섭',section:'항목 추가',path:'뛰다에서 묻다로',works:'대표 작업',chron:'작품 연보',awards:'수상',career:'경력 · 학력',teaching:'교육 · 워크숍',contact:'연락: ',copy:'복사',copied:'복사됨',select:'주소를 선택해 복사하세요',video:'영상',next:' — 사진을 누르면 다음 사진으로 넘어갑니다',title:'배요섭',fail:'페이지 내용을 불러오지 못했습니다. 새로고침해 주세요.'}};
+    en:{more:'Read more →',back:'← BAE Yosup',section:'Add section',path:'From Tuida to Muddha',works:'Selected Works',chron:'Chronology',awards:'Awards',career:'Positions & Education',teaching:'Teaching',contact:'Contact: ',copy:'copy',copied:'copied',select:'select the address to copy',video:'Video',chron:'Process chronology & notes →',next:' — click the photo for the next one',title:'BAE Yosup',fail:'The page content could not be loaded. Reload to try again.'},
+    ko:{more:'자세히 보기 →',back:'← 배요섭',section:'항목 추가',path:'뛰다에서 묻다로',works:'대표 작업',chron:'작품 연보',awards:'수상',career:'경력 · 학력',teaching:'교육 · 워크숍',contact:'연락: ',copy:'복사',copied:'복사됨',select:'주소를 선택해 복사하세요',video:'영상',chron:'작업 연대기와 과정 노트 →',next:' — 사진을 누르면 다음 사진으로 넘어갑니다',title:'배요섭',fail:'페이지 내용을 불러오지 못했습니다. 새로고침해 주세요.'}};
   function u(k){return UI[lang][k];}
   function loc(){return {en:'',ko:''};}
   // A text field is either a plain string (shared by both languages) or {en, ko}.
@@ -243,6 +244,7 @@ input[type=file]{display:none}
           T('p',b+'text','pre','Description'),
           T('p',b+'role','muted','Role'),
           w.link&&!editing?h('p',null,h('a',{href:w.link,target:'_blank',rel:'noopener'},u('video'))):null,
+          w.chron&&!editing&&w.chron?h('p',null,h('a',{href:w.chron},u('chron'))):null,
           h('div',{class:'field'},'Video link',T('span',b+'link',null,'https://…'))),
         h('div',{class:'c3 bw'},
           editing?(first?fig(first,0,'work-img'):null):slider(w),

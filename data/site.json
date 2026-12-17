@@ -77,6 +77,30 @@
   "featured": [
     {
       "title": {
+        "en": "The Sense of the Hand — Materiality of the Soul",
+        "ko": "손의 감각 — 영혼의 물성"
+      },
+      "year": "2025–2026",
+      "venue": {
+        "en": "Modu Art Theater, Seoul (showcase, December 2026)",
+        "ko": "모두예술극장, 서울 (쇼케이스, 2026년 12월)"
+      },
+      "role": {
+        "en": "Director",
+        "ko": "연출"
+      },
+      "text": {
+        "en": "A long-term performance project that treats touch as a primary way of knowing. It began with the hands of blind massage therapists. Over eighteen months, blind and sighted artists built a language for speaking and listening with the hands through hand sentences, tactile poems, clay and hands, and sound walks in Hwacheon. The audience enters the performance through a short workshop that opens the sense of touch, then meets tactile cushions, whispers and near-distance video.",
+        "ko": "촉각을 인식의 출발점으로 시작한 퍼포먼스 작업. 시각장애 안마사들의 손에서 출발해, 눈이 보이는 예술가와 보이지 않는 예술가들이 18개월 동안 손 문장, 촉각시, 흙과 손, 화천의 소리 산책을 거치며 손으로 말하고 듣는 언어를 만들었다. 관객은 촉각을 여는 미니 워크숍을 거쳐 공연으로 들어와서 촉각의 감각을 더 열어놓고 공연을 감상한다. "
+      },
+      "images": [
+        "img/up-1797524784453.jpg"
+      ],
+      "link": "",
+      "chron": "son-ui-gamgak/"
+    },
+    {
+      "title": {
         "en": "Singularity",
         "ko": "싱귤래리티"
       },
@@ -206,6 +230,17 @@
     }
   ],
   "works": [
+    {
+      "year": "2025 ~2026",
+      "title": {
+        "en": "The Sense of the Hand — Materiality of the Soul",
+        "ko": "손의 감각 — 영혼의 물성"
+      },
+      "note": {
+        "en": "Director · Muddha + Modu Art Theater",
+        "ko": "연출 · 궁리소묻다 + 모두예술극장"
+      }
+    },
     {
       "year": "2022 ~2024",
       "title": {
